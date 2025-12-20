@@ -157,7 +157,7 @@ if __name__ == '__main__':
     else:
         lock_error = QMessageBox()
         lock_error.setIcon(QMessageBox.Icon.Information)
-        lock_error.setText('Приложение уже запущено')
+        lock_error.setText('Приложение уже start')
         lock_error.setWindowTitle('Ошибка')
         lock_error.setWindowIcon(ICON)  # Установите иконку окна
         lock_error.exec()
