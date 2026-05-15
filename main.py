@@ -88,7 +88,7 @@ class MainWindow(QWidget):
 
     def stop_timer(self) -> None:
         self.timer.stop()
-        self.info.setText('Таймер не запущен')
+        self.info.setText('Таймер не включен')
         self.stop.setDisabled(True)
 
     def last_warning(self) -> None:
